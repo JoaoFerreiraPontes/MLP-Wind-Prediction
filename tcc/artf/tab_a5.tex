@@ -1,0 +1,11 @@
+\begin{table}[!htb]\centering\caption{Precisão do vento e do momento de inclinação por escala de tempo, com medições (Cabauw, C4)}\label{tab:util}\footnotesize\setlength{\tabcolsep}{2pt}\setstretch{1.0}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l rr rr rrrr c}\toprule
+ & \multicolumn{2}{c}{$R^2$ do vento} & \multicolumn{2}{c}{\shortstack{Inclinação,\\10 min (kN$\cdot$m)}} & \multicolumn{4}{c}{$R^2$ da inclinação, por média} & Equivalente\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-9}
+Método & 200~m & $\Delta v$ & RMSE & Viés & 10 min & 1 h & 1 dia & 7 dias & mensal (\%)\\\midrule
+$\alpha = 1/7$ & \UFixRv & \UFixRdv & \UFixTk & \UFixTb & \UFixRt & \UFixRh & \UFixRd & \UFixRs & \UFixEq\\
+$\alpha$ por hora & \UHoraRv & \UHoraRdv & \UHoraTk & \UHoraTb & \UHoraRt & \UHoraRh & \UHoraRd & \UHoraRs & \UHoraEq\\
+Expoente calibrado limitado & 0,88 & 0,32 & 522 & $-$61 & 0,58 & 0,64 & 0,72 & 0,72 & $-$28\% a +10\%\\
+Linha de base tabular & \UTabRv & \UTabRdv & \UTabTk & \UTabTb & \UTabRt & \UTabRh & \UTabRd & \UTabRs & \UTabEq\\
+MLP com hora & \UMlpRv & \UMlpRdv & \UMlpTk & \UMlpTb & \UMlpRt & \UMlpRh & \UMlpRd & \UMlpRs & \UMlpEq\\
+\bottomrule\end{tabular*}\fonte{Elaborada pelo autor (2026), a partir de dados do KNMI. Cabauw, 2025, cenário C4 (torre a 40 e 80~m), validação deixando um mês de fora. $\Delta v$: diferença entre o vento a 200 e a 80~m. Referência: momento de inclinação médio de \UtMed~kN$\cdot$m (971~kN$\cdot$m em valor absoluto, base das porcentagens) e desvio-padrão de \UtDp~kN$\cdot$m; 41.873 registros na faixa de operação. Equivalente mensal: faixa dos desvios do momento de inclinação equivalente ($p = 10/3$) nos 12 meses.}\end{table}

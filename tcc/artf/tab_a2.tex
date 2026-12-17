@@ -1,0 +1,10 @@
+\begin{table}[!htb]\centering\caption{Mato Grande: RMSE a 200~m (m/s) e redução da MLP com hora (\%, IC 95\%) em relação à melhor formulação analítica e à linha de base tabular}\label{tab:mg}\footnotesize\setlength{\tabcolsep}{2.2pt}\setstretch{1.0}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l rrrr rrr}\toprule
+Cenário & \shortstack[r]{Melhor\\analítica} & \shortstack[r]{Linha de\\base} & GBM & MLP & \shortstack[r]{Redução: vento,\\contra a analítica} & \shortstack[r]{Redução: vento,\\contra a linha de base} & \shortstack[r]{Redução: inclinação,\\contra a linha de base}\\\midrule
+S1 & 1,15 & 0,90 & 0,84 & 0,84 & 27,1 (24,3 a 29,7) & 7,4 (6,4 a 8,6) & 5,6 (4,9 a 6,3)\\
+S2 & 0,63 & 0,66 & 0,58 & 0,58 & 8,2 (6,7 a 9,7) & 12,3 (10,9 a 13,8) & 11,6 (10,0 a 13,4)\\
+S3 & 0,43 & 0,41 & 0,40 & 0,40 & 5,5 (4,0 a 6,9) & 2,1 (1,7 a 2,6) & 3,6 (3,2 a 4,1)\\
+S4 & 0,38 & 0,38 & 0,33 & 0,33 & 13,4 (11,3 a 15,4) & 12,5 (11,2 a 13,9) & 16,0 (14,6 a 17,6)\\
+S5, com potência$^{*}$ & 0,41 & 0,36 & 0,34 & 0,34 & 15,8 (14,5 a 17,1)$^{*}$ & 4,0 (3,4 a 4,6) & 2,6 (2,2 a 3,2)\\
+S5, sem potência & 0,41 & -- & -- & 0,38 & 5,5 (4,4 a 6,6) & -- & --\\
+\bottomrule\end{tabular*}\fonte{Elaborada pelo autor (2026). Melhor analítica: $\alpha$ por hora em S1, S3 e S5 e $\alpha$ dinâmico calibrado por hora em S2 e S4. Validação deixando um mês de fora; intervalos por \textit{bootstrap} em blocos diários. S5: anemômetro no cubo. $^{*}$Com potência, a linha de base, o GBM e a MLP usam a potência sintética, que as formulações analíticas não usam; a redução contra elas inclui o ganho dessa informação. A comparação com a mesma informação é a da linha sem potência.}\end{table}

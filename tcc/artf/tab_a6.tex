@@ -1,0 +1,16 @@
+\begin{table}[!htb]\centering\caption{Verificações de robustez acrescentadas após a obtenção dos dados}\label{tab:rob}\footnotesize\setlength{\tabcolsep}{3pt}\setstretch{1.0}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.33\textwidth} >{\raggedright\arraybackslash}p{0.09\textwidth} L}\toprule
+Verificação & Cenário & Resultado\\\midrule
+Hiperparâmetros escolhidos dentro de cada treino (validação aninhada) & S4 & Vantagem sobre a linha de base de \NestRed{} (IC 95\% de \NestCi), contra \ZSdTabRed; \NestPior{} com a pior das nove configurações em cada mês\\
+Pior configuração fixa da grade, (32, 16) e $\lambda = 10^{-3}$ & S2 & Vantagem de \HpSbPior, contra \ZSbTabRed\\
+Parada antecipada com bloco contínuo do fim do treino & S4 & RMSE \EsDif{} maior; vantagem de \EsRed{} (IC 95\% de \EsCi)\\
+Cinco sementes da MLP & S3, S4, C3, C4 & Vantagem de 1,8\% a 3,1\% (S3), 12,5\% a 13,5\% (S4), 0,8\% a 1,5\% (C3) e 4,6\% a 5,6\% (C4)\\
+Regressão linear com as mesmas entradas & S1 a S4, C3, C4 & Pior que a linha de base tabular, em 2,0\% (C3) a 30,0\% (S1)\\
+\textit{Bootstrap} em blocos semanais & Todos & Intervalos de \WkMin{} a \WkMax{} vezes mais largos; todas as reduções continuam significativas (autocorrelação do erro da MLP em S4: 0,32 em 1 dia e 0,20 em 7 dias)\\
+Sem o critério de Tukey & C4 & MLP com \TkMlp~m/s; vantagem de \TkTab, contra \VCbRedtab; indicador do mancal \TkEq, contra \VCbEqmlphv\\
+Só meses e semanas com ao menos 80\% dos registros (junho e agosto: 58\% e 26\%) & C4 & Faixas mensais iguais; $R^2$ semanal da MLP de 0,85 e erro de 14\%, contra 16\%\\
+Nível de 40~m também estimado no cálculo das cargas & C3 & Momento de inclinação da MLP: RMSE de 59,1\%, contra 56,0\%; indicador do mancal de −14,8\%, contra −14,2\%\\
+Anemômetro a 100~m, sem interpolação entre níveis-alvo & S5 & 0,33~m/s a 200~m e 22,7\% no momento de inclinação, contra \ZSemlph{}~m/s e \ZSeTiltmlph\\
+Tabela de forças seccionais contra o cálculo direto do BEM & -- & Diferenças de até \BemErrPot{} na potência e \BemErrAmp{} na amplitude 1P\\
+Discretização do BEM refinada (144 azimutes, 240 faixas, 60 seções, passo de 0,25~m/s) & S4 & Indicadores relativos alterados em até 0,05 ponto percentual (amostra de 20 mil registros)\\
+\bottomrule\end{tabularx}\fonte{Elaborada pelo autor (2026). Vantagem: redução do RMSE da MLP com hora a 200~m em relação à linha de base tabular.}\end{table}

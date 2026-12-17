@@ -1,0 +1,293 @@
+\documentclass[12pt,a4paper,oneside]{article}
+\usepackage{fontspec}
+\setmainfont{Carlito}[Ligatures={TeX,NoCommon}]
+\usepackage[italic,unicodeminus]{mathastext}
+\usepackage[a4paper,left=2.1cm,right=2.1cm,top=94.7bp,bottom=72bp,headheight=0pt,headsep=0pt,footskip=0pt]{geometry}
+\usepackage{calc}
+\usepackage{setspace,graphicx,booktabs,float,amsmath,amssymb,array,enumitem,tabularx,xcolor,ragged2e}
+\usepackage[font={footnotesize,bf},labelsep=endash,justification=centering,skip=4pt]{caption}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}\urlstyle{same}
+\usepackage{titlesec,icomma,indentfirst,needspace,placeins}
+\DeclareCaptionType[fileext=loq]{quadro}[Quadro][Lista de quadros]
+\graphicspath{{fig/}}
+\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Tabela}
+\hyphenpenalty=10000 \exhyphenpenalty=10000 \emergencystretch=3em \tolerance=2000
+\setlength{\parindent}{1.25cm}\setlength{\parskip}{0pt}
+\setstretch{1.21}
+% títulos no padrão dos TCCs-artigo do curso (1. INTRODUÇÃO; 2.1. Subtítulo)
+\titleformat{\section}{\normalfont\fontsize{14}{17}\selectfont\bfseries}{\thesection.}{0.4em}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{14pt}{10pt}
+\titleformat{\subsection}{\normalfont\fontsize{13}{16}\selectfont}{\thesubsection.}{0.4em}{}
+\titlespacing*{\subsection}{0pt}{9pt}{5pt}
+\titleformat{\subsubsection}{\normalfont\itshape}{\thesubsubsection.}{0.4em}{}
+% cabeçalho e rodapé do modelo (posições medidas nos TCCs nº 16, 17 e 19)
+\definecolor{cinzaNum}{gray}{0.502}\definecolor{cinzaCaixa}{gray}{0.851}\definecolor{cinzaLinha}{gray}{0.851}
+\newcommand{\cabecalho}{PONTES \& PRADO (2026)}
+\newcommand{\rodape}{Engenharia de Energia-IFRN, Ano 2026, TCC nº XX}
+\pagestyle{empty}
+\AddToHook{shipout/background}{\setlength{\unitlength}{1bp}%
+ \put(64.9,-61.7){\fontsize{12}{14}\selectfont\bfseries\cabecalho}%
+ \put(457.0,-79.9){\includegraphics[width=79.5bp,height=45.7bp]{logo_ee.png}}%
+ \put(58.8,-80.6){\rule{476.7bp}{0.4bp}}%
+ \put(59.5,-778.7){\rule{476bp}{0.5bp}}%
+ \put(487.9,-800.5){\textcolor{cinzaNum}{\rule{47.6bp}{21.8bp}}}%
+ \put(65.3,-793.7){\fontsize{12}{14}\selectfont\rodape}%
+ \put(493.7,-793.7){\fontsize{12}{14}\selectfont\textcolor{white}{\thepage}}}
+\newcommand{\fonte}[1]{\par\vspace{2pt}{\footnotesize\setstretch{1}Fonte: #1\par}}
+\newcommand{\fig}[4]{\begin{figure}[!htb]\centering\caption{#2}\label{#3}\includegraphics[width=#4\textwidth]{#1}\fonte{Elaborada pelo autor (2026).}\end{figure}}
+\newcommand{\figH}[4]{\begin{figure}[H]\centering\caption{#2}\label{#3}\includegraphics[width=#4\textwidth]{#1}\fonte{Elaborada pelo autor (2026).}\end{figure}}
+\renewcommand{\arraystretch}{1.1}
+\setlist{itemsep=1pt,topsep=3pt,leftmargin=1.25cm}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\campo}[1]{\rule{#1}{0.4pt}}
+\newcommand{\caixachave}[2]{\noindent{\setlength{\fboxrule}{0.8bp}\setlength{\fboxsep}{5bp}\fbox{\parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule}{\setstretch{1}\fontsize{10}{12.2}\selectfont\raggedright\textbf{#1} #2}}}\par}
+\input{num}\input{num2}\input{num3}\input{num4}\input{num5}\input{num6}\input{num7}\input{num8}\input{num9}\input{num10}\input{num11}
+\input{cites}
+\begin{document}
+\frenchspacing
+\begingroup\setstretch{1}
+{\centering\fontsize{14}{17}\selectfont\bfseries
+INSTITUTO FEDERAL DO RIO GRANDE DO NORTE\\
+CAMPUS NATAL-CENTRAL\\
+DIRETORIA ACADÊMICA DE INDÚSTRIA\\
+Coordenação de Engenharia de Energia\\[14pt]
+Trabalho de Conclusão de Curso – Artigo técnico-científico
+\par}
+\vspace{9pt}
+\noindent\hspace*{226.9bp}\parbox[t]{249.1bp}{\fontsize{11}{13.4}\selectfont\justifying\noindent Trabalho apresentado como parte dos requisitos obrigatórios para a obtenção do grau de Engenheiro de Energia, sob a orientação do professor Dr. Rafael Nunes de Almeida Prado.}\par
+\vspace{10pt}
+{\centering\fontsize{14}{17}\selectfont\bfseries
+APRENDIZADO DE MÁQUINA NA ESTIMATIVA DO CISALHAMENTO DO VENTO ACIMA DO CUBO E DE INDICADORES DE FADIGA DO MANCAL PRINCIPAL: Prova de conceito com verificação em medições de vento
+\par}
+\vspace{3pt}
+\noindent\colorbox{cinzaCaixa}{\parbox{\dimexpr\textwidth-2\fboxsep}{\centering\fontsize{10}{12.2}\selectfont\vspace{3pt}
+\textbf{J. V. P. F. PONTES\textsuperscript{*} e R. N. A. PRADO}\\
+Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte - IFRN\\
+\textbf{Engenharia de Energia – Campus Natal Central}\\
+\textit{“matrícula: \campo{3.2cm}”}, \campo{5cm}\textsuperscript{*}\vspace{3pt}}}\par
+\vspace{5pt}
+{\centering\fontsize{9}{11}\selectfont
+Artigo apresentado em \campo{0.5cm}/\campo{0.5cm}/2026 e correções finalizadas em \campo{0.5cm}/\campo{0.5cm}/2026\\
+\textbf{Composição da banca:}\\
+Dr. Rafael Nunes de Almeida Prado (Orientador)\\
+\campo{5cm} (Examinador 1)\\
+\campo{5cm} (Examinador 2)\par}
+\vspace{3pt}\noindent\textcolor{cinzaLinha}{\rule{\textwidth}{1bp}}\par
+\vspace{2pt}
+\noindent{\fontsize{12}{14}\selectfont\bfseries RESUMO}\par
+{\fontsize{10}{12.2}\selectfont\noindent\justifying
+O cisalhamento do vento gera um momento de inclinação no mancal principal de aerogeradores, mas o perfil acima do cubo raramente é medido. Esta prova de conceito avalia se uma rede Perceptron Multicamadas (MLP) estima esse cisalhamento e indicadores de fadiga derivados dele melhor que a Lei de Potência com a mesma informação, usando dados de modelo do Mato Grande (RN), cargas calculadas por um modelo de elemento de pá, e não medidas, e medições de vento de Cabauw e da Rede SONDA. No modelo, $\alpha = 1/7$ subestimou o indicador do mancal em 32\% a 57\%. A MLP superou a Lei de Potência em todos os cenários válidos, mas uma linha de base tabular obteve a maior parte do ganho: a vantagem da rede sobre ela foi de 0,8\% a 7,4\% com um nível medido e de \VCbRedtab{} a \ZSdTabRed{} com dois. Com medições de vento, o erro do momento de inclinação foi de cerca de 50\% por registro e de \UMlpEs{} em médias semanais: as estimativas servem a indicadores agregados.\par}
+\vspace{5pt}
+\caixachave{PALAVRAS-CHAVE:}{energia eólica; cisalhamento do vento; aprendizado de máquina; mancal principal.}
+\vspace{5pt}
+{\centering\fontsize{14}{17}\selectfont\bfseries
+MACHINE LEARNING TO ESTIMATE WIND SHEAR ABOVE THE HUB AND MAIN-BEARING FATIGUE INDICATORS: A proof of concept with measured wind
+\par}
+\vspace{2pt}
+\noindent{\fontsize{12}{14}\selectfont\bfseries ABSTRACT}\par
+{\fontsize{10}{12.2}\selectfont\noindent\justifying
+Wind shear causes a tilt moment on the wind turbine main bearing, but the profile above the hub is rarely measured. This proof of concept assesses whether a multilayer perceptron (MLP) estimates shear and fatigue indicators derived from it better than the power law given the same information, using model data from Mato Grande (Brazil), loads computed with a blade element model rather than measured, and wind measurements from Cabauw and SONDA. In the model, $\alpha = 1/7$ underestimated the main-bearing indicator by 32\% to 57\%. The MLP beat the power law in all valid scenarios, but a tabular baseline obtained most of the gain: the network's advantage over it was 0.8\% to 7.4\% with one measured level and 5.6\% to 12.5\% with two. With wind measurements, the tilt-moment error was about 50\% per record and 16\% for weekly averages: the estimates suit aggregated indicators.\par}
+\vspace{5pt}
+\caixachave{KEYWORDS:}{wind energy; wind shear; machine learning; main bearing.}
+\endgroup
+\clearpage
+
+\section{Introdução}
+
+Os aerogeradores atuais têm rotores de 130~m de diâmetro ou mais, e máquinas com rotor de 182~m já foram contratadas para parques no Rio Grande do Norte \cite{gwec,infomoney2024}. Um rotor de 130~m com cubo a 110~m varre as alturas de 45 a 175~m, ao longo das quais a velocidade do vento, em geral, cresce com a altura. Esse cisalhamento faz cada pá encontrar ventos diferentes ao longo da rotação, o que produz uma carga cíclica na frequência de rotação (1P) e um momento que tende a inclinar o rotor e é transmitido ao eixo e ao mancal principal \cite{burton,hart2020}. O mancal principal é um componente crítico: sua substituição exige, em geral, a remoção do rotor, e há registros, compilados por \citet{hart2020}, de taxas de falha de até 30\% ao longo de 20 anos.
+
+Os sistemas de supervisão e aquisição de dados (SCADA) registram a potência e o vento em um único ponto da nacele. Em operação, o perfil acima do cubo raramente é medido: as torres anemométricas em geral não cobrem todo o rotor, e sensores remotos, como o LiDAR, são usados em campanhas ou em poucas turbinas; nas demais, as cargas costumam ser estimadas com perfis idealizados, em geral a Lei de Potência \cite{waars2017,frontiers2023}. Trabalhos com aprendizado de máquina relatam ganhos na extrapolação vertical \cite{vassallo,rouholahnejad2025}, mas não traduzem o perfil em cargas e mostram que o ganho diminui quando a Lei de Potência usa a mesma informação de entrada \cite{rehman2022}.
+
+Este trabalho pergunta se uma rede neural treinada com perfis de referência estima o cisalhamento acima do cubo e indicadores das cargas que ele causa melhor que as formulações analíticas com a mesma informação, e quanto desse desempenho se deve ao aprendizado de máquina, e não à informação de entrada. O objetivo é avaliar, como prova de conceito, uma rede do tipo Perceptron Multicamadas (MLP) para essa estimativa, em um ambiente controlado e em medições. As hipóteses são: (H1) as cargas causadas pelo cisalhamento se concentram nas noites; (H2) com a mesma informação, a MLP supera a melhor formulação analítica quando recebe um indicador indireto de estabilidade; (H3) erros de perfil se amplificam nas cargas; (H4) as grandezas de uma turbina sem LiDAR (vento na nacele e potência) estimam o momento de inclinação com erro comparável ao de uma torre de dois níveis; e (H5) a potência verifica a velocidade equivalente, mas não a forma do perfil. O trabalho não valida um parque nem estima cargas de projeto.
+
+As contribuições são três: a propagação do erro de perfil a indicadores de fadiga do rotor, e não apenas ao vento; a comparação com a mesma informação de entrada, com uma linha de base tabular e um segundo modelo de aprendizado de máquina, que separa o ganho do algoritmo do ganho da informação; e a verificação em duas bases medidas, segundo um protocolo fixado antes da obtenção dos dados.
+
+\section{Fundamentação teórica}
+
+\subsection{Cisalhamento e Lei de Potência}
+
+Em condições típicas, durante o dia a convecção mistura a camada limite e o cisalhamento é menor; à noite, a estratificação estável suprime a turbulência e o cisalhamento tende a crescer, embora nuvens, advecção e jatos de baixos níveis possam alterar esse padrão \cite{stull}. A teoria de similaridade de Monin-Obukhov descreve esse efeito, mas exige grandezas raramente medidas em rotina; por isso, neste trabalho, a hora do dia e a diferença de velocidade entre dois níveis são usadas como indicadores indiretos da estabilidade, e não como sua medida. A Lei de Potência dispensa esses parâmetros \cite{manwell}:
+\begin{equation}
+v(h) = v_{\text{ref}}\left(\frac{h}{h_{\text{ref}}}\right)^{\alpha}, \qquad \alpha_{12} = \frac{\ln(v_2/v_1)}{\ln(h_2/h_1)},
+\label{eq:lp}
+\end{equation}
+em que $\alpha_{12}$ é o expoente obtido de medições simultâneas em duas alturas. O expoente resume empiricamente o efeito da rugosidade, da estabilidade e de outros fatores locais, como o relevo, e varia de próximo de zero, em condições convectivas, a mais de 0,4, em noites estáveis \cite{stull,manwell}; \citet{peterson} já alertavam para o uso indiscriminado do valor $\alpha = 1/7$. Distinguem-se cinco formas de aplicá-la, sempre a partir do nível medido mais alto: (a) expoente fixo ($1/7$); (b) expoente empírico constante, calculado com as médias do período de treino; (c) expoente por hora do dia, que representa o ciclo diurno médio; (d) expoente dinâmico, $\alpha_{12}$ medido a cada instante entre dois níveis; e (e) expoente dinâmico calibrado, em que o expoente acima da torre é obtido por regressão linear sobre $\alpha_{12}$, ajustada no treino para cada hora do dia, o ajuste de cisalhamento usual em estudos de recurso. As formas (b), (c) e (e) usam dados do nível-alvo no treino, como os modelos de aprendizado de máquina.
+
+\subsection{Velocidade equivalente e potência}
+
+Em rotores grandes, a velocidade no cubo não representa o fluxo de energia em toda a área varrida. A norma IEC 61400-12-1 adota a velocidade equivalente do rotor \cite{iec6140012,wagner2009}:
+\begin{equation}
+\text{REWS} = \left(\sum_{i=1}^{n_h} v_i^{3}\,\frac{A_i}{A}\right)^{1/3},
+\label{eq:rews}
+\end{equation}
+em que a área do rotor $A$ é dividida em $n_h$ faixas horizontais de área $A_i$ e velocidade $v_i$. Abaixo da velocidade nominal, a potência é aproximadamente proporcional a $\text{REWS}^3$, e sua inversão pela curva de potência fornece uma estimativa da REWS; acima dela, a potência é limitada pelo controle e não informa a REWS. A potência carrega, portanto, informação sobre o perfil, mas de forma integral: responde à velocidade equivalente, e não à distribuição do vento entre as metades superior e inferior do rotor.
+
+\subsection{Cargas no rotor e fadiga}
+
+Na teoria do momento do elemento de pá (BEM), as forças por unidade de comprimento normal ao plano do rotor são $N' = \tfrac{1}{2}\rho W^2 c\,(C_l\cos\phi + C_d\sin\phi)$, em que $W$ é a velocidade relativa, $c$ a corda, $\phi$ o ângulo de escoamento e $C_l$ e $C_d$ os coeficientes de sustentação e arrasto \cite{hansen2015,ning2014}. Com cisalhamento, a seção a uma distância $r$ do eixo, na posição azimutal $\psi$ (zero com a pá vertical, para cima), está na altura $z = H + r\cos\psi$, desprezado o pequeno ângulo de cone, e a velocidade incidente varia ao longo da rotação. Integrando $N'$ nas três pás, do raio do cubo $R_h$ à ponta $R$, obtém-se o momento de inclinação do rotor, positivo quando a metade superior do disco é mais carregada:
+\begin{equation}
+M_{\text{incl}} = \sum_{b=1}^{3}\int_{R_h}^{R} N'(r,\psi_b)\, r\cos\psi_b\,dr .
+\label{eq:tilt}
+\end{equation}
+Para cargas variáveis, a carga equivalente de dano (DEL) é a variação de carga constante que, aplicada $N_{\text{eq}}$ vezes, produz o mesmo dano do histórico real \cite{burton}:
+\begin{equation}
+S_{\text{eq}} = \left(\frac{\sum_i n_i\, S_i^{m}}{N_{\text{eq}}}\right)^{1/m},
+\label{eq:del}
+\end{equation}
+com $m \approx 10$ para laminados de fibra de vidro. Neste trabalho, $S_i$ é a diferença entre o máximo e o mínimo do momento fletor na raiz de uma pá ao longo de uma rotação, um ciclo por volta dominado pela componente 1P, e $n_i = \Omega_i\,\Delta t$, em que $\Omega_i$ é a rotação e $\Delta t$ a duração do registro. Para rolamentos, a vida nominal segue $L = (C/P)^{p}$, com $p = 10/3$ para rolos, em que $P$ é a carga dinâmica equivalente no rolamento \cite{iso281,kenworthy2024}. Como $P$ depende do trem de força, que não foi modelado, o indicador adotado é o momento de inclinação equivalente, média do mesmo tipo ponderada pelo número de rotações:
+\begin{equation}
+M_{\text{eq}} = \left(\frac{\sum_i \Omega_i\,|M_{\text{incl},i}|^{p}}{\sum_i \Omega_i}\right)^{1/p}.
+\label{eq:meq}
+\end{equation}
+Ele representa a contribuição aerodinâmica do cisalhamento para o carregamento do mancal, e não a carga no rolamento nem sua vida. Com expoentes altos, os dois indicadores são dominados pelos maiores valores, que ocorrem com vento e cisalhamento fortes: dobrar a carga multiplica o termo de dano por $2^{10/3} \approx 10$ no mancal e por $2^{10} \approx 1.000$ na pá.
+
+A estabilidade afeta as cargas por caminhos opostos: em condições estáveis, o cisalhamento é maior e a turbulência menor. Em simulações, as cargas das pás foram pouco afetadas, porque os dois efeitos se compensam, enquanto as do rotor e da torre foram \cite{sathe2013}; em medições em uma turbina de 15~MW, a diferença entre condições instáveis e estáveis chegou a 98\% na base da torre e a 20\% na flexão das pás abaixo da velocidade nominal, mas foi de cerca de −2\% acima dela \cite{patel2026}. Por isso, o momento de inclinação do rotor, e não a fadiga total da pá, é a grandeza principal deste trabalho.
+
+\subsection{Aprendizado de máquina e trabalhos relacionados}
+
+A MLP é uma rede direta de camadas totalmente conectadas, cuja inferência se reduz a multiplicações de matrizes \cite{haykin}; o \textit{gradient boosting} (GBM) é um conjunto aditivo de árvores de regressão \cite{friedman}. Em séries temporais, a validação deve deixar de fora blocos contínuos, para não superestimar o desempenho \cite{bergmeir}. Na extrapolação vertical, \citet{vassallo} mostraram que variáveis com significado físico reduzem o erro de redes neurais em relação à Lei de Potência, e \citet{rouholahnejad2025}, com LiDAR flutuante no Mar do Norte, obtiveram RMSE 39\% menor que o de uma reanálise corrigida, com erros maiores em condições estáveis. \citet{bodini2020} mostraram que o ganho diminui quando o modelo é aplicado a outro sítio. \citet{rehman2022} obtiveram erro percentual absoluto médio de 13,36\% com aprendizado de máquina, contra 15,73\% da Lei de Potência com coeficientes adaptativos e 33,50\% com $\alpha = 1/7$: com a mesma informação, a diferença diminui consideravelmente.
+
+\section{Materiais e métodos}
+
+A Figura~\ref{fig:fluxo} resume as etapas do trabalho.
+
+\fig{fluxo_tcc.png}{Etapas metodológicas do trabalho}{fig:fluxo}{0.7}
+
+\subsection{Dados}
+
+O ambiente controlado, um experimento numérico em que o perfil de referência é conhecido, usa as séries de 2022 da base Sup3rWind para o ponto 5,53°~S, 35,81°~O (Mato Grande, RN), com passo de 5~minutos, resolução de 2~km e vento a 10, 40, 100, 160 e 200~m \cite{sup3rwind}, convertidas de UTC para a hora local, o que deixa sem dados as três últimas horas de 31 de dezembro (36 registros). A base é gerada por redes generativas treinadas com simulações de mesoescala e aplicadas à reanálise ERA5: o perfil completo faz o papel de uma campanha hipotética de LiDAR, mas é um produto de modelo, possivelmente mais regular que a atmosfera real. A verificação usa medições: o ano de 2025 do produto validado da torre de Cabauw, nos Países Baixos, a 10, 20, 40, 80, 140 e 200~m, em médias de 10~minutos convertidas para a hora solar \cite{knmi_cabauw,bosveld2020}; e a estação de São João do Cariri (PB) da Rede SONDA, a 25 e 50~m, de junho de 2007 a maio de 2008, obtida de cópias arquivadas, com horários em UTC convertidos para UTC$-3$ \cite{sonda,sondascr}. Registros com algum nível ausente ou fora da faixa física (0 a 50~m/s) foram descartados, e valores extremos foram removidos pelo critério de Tukey, com três intervalos interquartis. Os limites foram calculados com o ano inteiro de cada base, antes da validação. No Mato Grande e na SONDA, esse critério não removeu nenhum registro (\RNNqc{} e \VNn{} registros). Em Cabauw, dos 52.560 registros de 2025, 6.545 tinham algum nível ausente, sobretudo a 40~m em junho e agosto, 2 saíram do ano com a conversão para a hora solar, e o critério removeu \TkN{} registros de \TkDias{} dias de tempestade, restando \VCn{}; como são eventos reais, os resultados de C4 foram recalculados sem o filtro (Seção~\ref{sec:rob}).
+
+\subsection{Cenários e métodos comparados}
+
+O Quadro~\ref{tab:cen} resume os cenários de informação. Em cada um, uma parte do perfil é a entrada e os demais níveis que cortam ou delimitam o rotor são estimados. O cenário S5 representa uma turbina sem LiDAR: o vento de nacele é o perfil interpolado no cubo (110~m), com ruído de 2\%, e a potência é calculada pelo modelo BEM com o perfil de referência, com ruído de 3\%; a rotação não foi usada, porque, no modelo, entregaria a REWS sem ruído. Esse vento de nacele é interpolado entre níveis que também são alvos (cerca de 80\% de 100~m e 20\% de 160~m); por isso, S5 foi repetido com o anemômetro a 100~m, sem interpolação (Seção~\ref{sec:rob}).
+
+\input{tab_a1}
+
+Foram comparados, com a mesma informação de entrada (exceto em S5, em que as formulações analíticas não usam a potência), as variantes da Lei de Potência, com coeficientes calculados só no treino; uma linha de base tabular; a MLP; e o GBM. A referência analítica com hora é o expoente por hora nos cenários com um nível e o expoente dinâmico calibrado por hora nos cenários com dois níveis; nas tabelas, a melhor formulação analítica é a de menor erro entre as avaliadas. No teste, o expoente medido entre dois níveis foi limitado ao intervalo usado no treino ($-0{,}5$ a $1{,}5$). A linha de base tabular estima o vento no nível-alvo $h_t$ pela razão entre as médias de treino na célula das entradas:
+\begin{equation}
+\hat{v}(h_t) = v_m \cdot \frac{\overline{v(h_t)}_{\,k}}{\overline{v_m}_{\,k}}, \qquad k = k(\text{hora},\,v_m,\,x),
+\label{eq:tab}
+\end{equation}
+em que $v_m$ é o vento no nível medido mais alto e a célula $k$ combina a hora do dia com faixas de igual frequência de $v_m$ (10 faixas) e, com dois níveis, de $\alpha_{12}$ (8 faixas de velocidade e 4 de expoente) ou, em S5, da razão entre a REWS derivada da potência e o vento de nacele; células com menos de 30 registros usam a razão da hora. Como as formulações analíticas condicionam apenas à hora, e não à própria velocidade, a linha de base separa o ganho desse condicionamento, que não exige aprendizado de máquina, do ganho do modelo. A linha de base também é ajustada aos dados, mas apenas por médias em células; a vantagem da MLP sobre ela mede o ganho do modelo flexível, aqui chamado de contribuição do aprendizado de máquina.
+
+A MLP, implementada com o Scikit-learn 1.9 \cite{pedregosa}, tem camadas ocultas (128, 64), ativação ReLU, perda quadrática, regularização $\lambda = 10^{-2}$, otimizador Adam com taxa de aprendizado inicial de $10^{-3}$, lotes de 200 registros e até 300 épocas, com parada após 10 épocas sem melhora em 10\% do treino; as entradas são padronizadas com a média e o desvio do treino, a semente é fixa, a hora entra como seno e cosseno, e todas as alturas-alvo são estimadas simultaneamente. O GBM (\textit{histogram gradient boosting} do Scikit-learn) usa taxa de aprendizado 0,1, 15 folhas por árvore e até 300 iterações com parada antecipada. Cada modelo foi treinado com e sem a hora. Os hiperparâmetros da MLP e do GBM foram escolhidos por busca em grade no cenário S2, com validação cruzada de origem móvel nos meses de janeiro a agosto, e mantidos em todos os cenários e bases. Como esses meses também são de teste, a escolha poderia favorecer os modelos no Mato Grande; por isso, S4 foi refeito com os hiperparâmetros escolhidos dentro de cada treino (validação aninhada) e, como o Scikit-learn sorteia os 10\% da parada antecipada, misturando registros vizinhos no tempo, também com esses 10\% em um bloco contínuo do fim do treino (Seção~\ref{sec:rob}). As entradas restringiram-se à velocidade nos níveis medidos e à hora, grandezas disponíveis nas três bases; a turbulência, a direção e a diferença de temperatura entre níveis, medidas em Cabauw mas ausentes da série Sup3rWind usada, não foram incluídas, para manter a mesma informação em todas as bases.
+
+\subsection{Validação e significância}
+
+A validação deixa um mês de fora, com um dia de separação antes e depois do mês de teste, e as previsões dos 12 meses são concatenadas, de modo que cada registro é avaliado por um modelo que não o viu. Ela é retrospectiva, como no preenchimento de uma campanha já encerrada, pois meses posteriores ao de teste entram no treino; o uso prospectivo, em outro ano, não foi avaliado. A métrica principal é o RMSE, e a comparação entre um método $A$ e uma referência $B$ usa a redução relativa $R = 1 - \text{RMSE}_A/\text{RMSE}_B$. Seus intervalos de confiança de 95\% são intervalos de percentil do \textit{bootstrap} em blocos diários \cite{kunsch}, com 2.000 reamostragens (1.000 nos indicadores de carga). Como o vento tem autocorrelação de alguns dias, eles foram recalculados com blocos semanais, com as mesmas previsões (Seção~\ref{sec:rob}); uma diferença é significativa quando o intervalo não contém zero. A comparação principal, fixada no protocolo, é a da MLP com hora contra a referência analítica com hora a 200~m (50~m na SONDA); as demais são complementares, sem correção para comparações múltiplas. A altura de 200~m, acima da ponta superior do rotor (175~m), é comum às bases e delimita a interpolação do perfil na metade superior do disco; os indicadores de carga integram o erro em todo o rotor. Treinos com 1, 3 e 6 meses consecutivos avaliam a duração da campanha de referência, e ruídos de 1\% e 2\% nos níveis medidos de S4 permitem comparar a torre a S5 com ruído de mesma ordem.
+
+\subsection{Modelo do rotor e indicadores de carga}
+
+Os perfis estimados foram propagados a um modelo BEM em regime permanente do aerogerador de referência IEA 3,4~MW (rotor de 129,8~m, cubo a 110~m, potência nominal de 3,37~MW) \cite{iea34}, implementado com o CCBlade, do pacote WISDEM 4.2.9 \cite{ning2014,wisdem}, com 30 seções e 36 posições azimutais. Com vento uniforme, o modelo atinge coeficiente de potência máximo de 0,48 e a potência nominal a 9,8~m/s, como na especificação da turbina. O perfil de cada registro foi reconstruído por interpolação linear no plano $\ln z \times \ln v$: os níveis estimados por cada método substituem os de referência, e os demais vêm da referência, iguais para todos os métodos; em C3, isso inclui o nível de 40~m, medido, mas não usado como entrada (Seção~\ref{sec:verif}). O ponto de operação foi definido pela REWS. Para que todos os métodos sejam comparados nos mesmos registros, os indicadores são calculados nos registros em que a REWS de referência fica entre 3 e 25~m/s e ponderados pela rotação de referência. São eles o RMSE por registro do momento de inclinação, Eq.~(\ref{eq:tilt}), em porcentagem da média de seu valor absoluto, e os desvios, em relação à referência, do momento de inclinação equivalente, Eq.~(\ref{eq:meq}), e do DEL 1P, Eq.~(\ref{eq:del}). Como $\Delta t$ é constante, ele e $N_{\text{eq}}$ se cancelam nesses desvios relativos. As cargas são aerodinâmicas e quase-estacionárias, adequadas para comparar métodos de estimativa do perfil, e não para estimar cargas de projeto; o indicador do mancal mede quanto um erro de perfil altera a contribuição do cisalhamento, e não a vida do mancal.
+
+Avaliou-se ainda um protótipo de sensor virtual, uma MLP que estima diretamente as cargas, e se a potência serve para verificar o perfil: variando o expoente com a REWS fixa e comparando a REWS de cada método com a obtida pela inversão de uma potência sintética, abaixo da velocidade nominal. O código, os dados do Mato Grande e de Cabauw, as previsões e um script que recalcula os principais números a partir delas compõem o pacote de reprodutibilidade entregue como material suplementar; os dados da SONDA devem ser obtidos das cópias arquivadas citadas.
+
+\subsection{Protocolo de verificação}
+
+A verificação seguiu um protocolo fixado antes da obtenção dos dados e documentado internamente, sem registro público com data, o que reduz seu valor formal como pré-registro: mesmos métodos e hiperparâmetros, treino e teste dentro de cada base e critério de sucesso de redução significativa do RMSE da MLP com hora em relação à referência analítica com a mesma informação. Em Cabauw, os cenários C3, C4 e C5 reproduzem S3, S4 e S5 com os níveis disponíveis; na SONDA, o cenário N2 estima o vento a 50~m a partir de 25~m. Após a obtenção dos dados, foram acrescentadas a linha de base tabular, a limitação do expoente medido no teste, a MLP sem potência e o GBM nos cenários com potência, além das verificações de robustez da Seção~\ref{sec:rob} e da análise por escala de tempo, que é exploratória. A linha de base, a limitação do expoente e as verificações de robustez tornam a comparação mais exigente para a rede.
+
+\section{Resultados e discussão}
+
+\subsection{Cisalhamento e concentração das cargas}
+
+No Mato Grande, o expoente tem ciclo diurno em todas as camadas (Figura~\ref{fig:camadas}). Entre 100 e 200~m, o expoente médio fica em \ValfCdia{} nas horas centrais do dia, sobe para \ValfCnoite{} à noite e chega a \ValfCmax{} às \ValfCmaxh~h. Medir até 100~m, portanto, não dispensa informação sobre a estabilidade para estimar a metade superior do rotor. A média e a mediana horárias diferem em no máximo 0,05; nas bases medidas (Seção~\ref{sec:verif}), usa-se a mediana, porque, com vento fraco, o expoente medido assume valores extremos.
+
+\fig{v2_alfa_camadas.png}{Expoente de cisalhamento médio por camada e por hora local no Mato Grande (2022)}{fig:camadas}{0.55}
+
+Com o perfil de referência, os registros noturnos (18 a 5~h) são \YfracNoite{} do tempo de operação, mas concentram \YtiltNoite{} da soma dos termos de dano do indicador do mancal e \YampNoite{} da soma dos termos de dano 1P (Figura~\ref{fig:dano}). Em Cabauw, com o perfil medido, as frações foram de \VHtilt{} e \VHamp{}, menos extremas, coerentes com o cisalhamento diurno maior em latitude média. Como a duração da noite a 52°~N varia muito ao longo do ano, a janela fixa foi comparada com a noite definida pelo Sol abaixo do horizonte: nesse caso, \NsTempo{} do tempo concentraram \NsMancal{} do indicador do mancal e \NsDano{} do dano 1P. A hipótese H1 é sustentada nas duas bases, para as cargas aerodinâmicas do modelo: um método que erre o cisalhamento das noites estáveis erra justamente nos registros que dominam a fadiga.
+
+\fig{v5_dano_hora.png}{Fração da soma dos termos de dano, Eqs.~(\ref{eq:del}) e (\ref{eq:meq}), acumulada em cada hora local no Mato Grande, com o perfil de referência, e fração do tempo de operação (traços pretos, de 3,9\% a 4,3\% por hora)}{fig:dano}{0.55}
+
+\subsection{Estimativa do perfil}\label{sec:perfil}
+
+A Tabela~\ref{tab:mg} resume a estimativa a 200~m. Com a mesma informação, a MLP com hora reduziu o RMSE em relação à melhor formulação analítica em todos os cenários (em S5, sem a potência, que as formulações analíticas não usam), com significância estatística, o que sustenta H2. Sem a hora e com um único nível, a MLP ficou muito atrás do expoente por hora (\YSamlp{} contra \YSahora{}~m/s em S1): sem um indicador indireto de estabilidade, seja a hora, seja um segundo nível, a rede não reproduz o ciclo do perfil. A 160~m, dentro do rotor, as reduções em relação à melhor formulação analítica foram semelhantes às de 200~m, de 4,3\% em S3 a 33,0\% em S1.
+
+\input{tab_a2}
+
+A linha de base tabular qualifica esse resultado. Com um único nível, ela captura quase todo o ganho, e a vantagem da MLP sobre ela fica entre \ZScTabRed{} e \ZSaTabRed: a maior parte da melhora de S1 vem de condicionar a estimativa à própria velocidade, o que o expoente por hora não faz. Com dois níveis, a vantagem se mantém (\ZSbTabRed{} em S2 e \ZSdTabRed{} em S4), porque o modelo explora uma relação não linear entre a diferença de velocidade, a hora e o perfil acima do cubo; uma regressão linear com as mesmas entradas foi pior que a própria linha de base (Seção~\ref{sec:rob}). O GBM ficou a no máximo \GbMaxDif{} da MLP em todos os cenários e bases, ora melhor, ora pior: o ganho não depende da arquitetura neural, e a MLP foi mantida pela simplicidade da inferência embarcada. A informação de entrada pesa mais que o método: o RMSE da MLP com hora cai de \YSamlph{}~m/s em S1 para \YSdmlph{}~m/s em S4.
+
+O expoente constante também produz um viés com ciclo diurno: no cenário S4, aplicado a partir de 100~m, vai de \VviesEmpMin{}~m/s na madrugada a \VviesEmpMax{}~m/s à tarde, e, em média, subestima o vento acima do cubo à noite e o superestima de dia (Figura~\ref{fig:perfis}). As formulações com hora e a MLP reduzem esse viés médio a valores próximos de zero, e seus perfis médios praticamente coincidem com a referência; o que as distingue é a dispersão em torno dele, medida pelo RMSE.
+
+\fig{perfis_s4.png}{Perfil vertical médio do vento no cenário S4 (torre a 40 e 100~m), à noite e de dia: referência e estimativas a 160 e 200~m. As curvas da MLP e do expoente calibrado praticamente se sobrepõem à referência. Faixa cinza: disco do rotor}{fig:perfis}{0.655}
+
+\subsection{Cargas no rotor}
+
+A Tabela~\ref{tab:cargas} mostra o erro de carga. Com $\alpha = 1/7$, o momento de inclinação equivalente foi subestimado em \YEqFixMinAbs{} a \YEqFixMaxAbs{} nos cenários S1 a S4, porque um expoente médio não representa as noites de cisalhamento forte que dominam o indicador: erros moderados de velocidade produzem erros grandes de carga, o que sustenta H3. Uma perturbação controlada do perfil de referência confirma a amplificação: um erro de 5\% nos níveis de 160 e 200~m mudou a REWS em 2\%, mas o momento equivalente em 18\%. Com qualquer método que use a hora, o desvio ficou em no máximo \ZEqHoraAbs, e a rede não foi sistematicamente melhor nesse indicador agregado. A vantagem da MLP aparece no erro por registro: em S4, o RMSE do momento de inclinação foi \YSdTiltRed{} menor que o da melhor formulação analítica e \ZSdTabTiltRed{} menor que o da linha de base.
+
+\input{tab_a3}
+
+\subsection{Turbina sem LiDAR e duração da campanha}\label{sec:s5}
+
+No cenário S5, que usa só grandezas sintéticas equivalentes às do SCADA, a MLP com potência obteve o menor erro a 200~m (Tabela~\ref{tab:mg}). A potência reduziu o erro em \ZSePot{} (\ZRuPot{} com mais ruído nos sinais), mas, como a REWS quase não varia com o expoente, ela funciona como uma segunda estimativa da intensidade do vento, e não do cisalhamento. Com a mesma informação das formulações analíticas (vento de nacele e hora), a MLP sem potência reduziu o RMSE em 5,5\% (IC 95\% de 4,4\% a 6,6\%); os 15,8\% contra o expoente por hora incluem, portanto, o ganho da informação de potência. No vento a 200~m, S5 ficou entre a torre sem ruído e com ruído de 2\%.
+
+No momento de inclinação, porém, o RMSE de S5 foi de \ZSeTiltmlph{} da média, acima dos \YSdnTiltmlph{} da torre com ruído, e a potência não o reduziu (\ZSeTiltPot, não significativo). A hipótese H4 não é sustentada, embora sem teste formal de equivalência: nem o vento no cubo nem a potência, que integra todo o disco, informam a assimetria vertical do rotor, que a torre mede na metade inferior. Com o anemômetro a 100~m, sem interpolação entre níveis-alvo, os erros foram iguais ou menores (Seção~\ref{sec:rob}): essa variante não indicou que a interpolação torne S5 otimista, e a conclusão não muda.
+
+A duração da campanha de referência também importa. Com um mês de treino, a MLP foi pior que a linha de base em S5 (\CpSeummlph{} contra \CpSeumtab~m/s) e empatou com o expoente calibrado em S4 (\CpSdummlph{} contra \CpSdumbest~m/s); com três e seis meses, superou-o em S4 em \CpSdtresred{} e \CpSdseisred. Uma campanha de LiDAR usada para treinar a rede deve cobrir alguns meses e, de preferência, o ciclo sazonal.
+
+\subsection{Resultados complementares: sensor virtual e potência}\label{sec:compl}
+
+O sensor virtual teve precisão semelhante à da estimativa em duas etapas (\ZSeDirTilt{} no momento de inclinação em S5 e \DrCdTilt{} em C4, contra \DrCdDuas). Exportada para linguagem C no cenário S4, a rede tem \WEmbParams{} parâmetros (\WEmbKB~kB) e levou de \WEmbTimeV~$\mu$s por inferência em um núcleo Intel Xeon de 2,1~GHz: é pequena o bastante para um controlador embarcado, o que não foi testado.
+
+Quanto à potência como verificação, mantida a REWS em 8~m/s, aumentar o expoente de 0 para 0,4 altera a potência em apenas \XdegPot, enquanto o momento de inclinação vai de zero a \XdegTilt~kN$\cdot$m. Com potência sintética, a comparação entre métodos pela REWS invertida reproduziu a redução calculada com a REWS de referência em S1 (\XSazred{} contra \XSaredtrue), mas não em S4 (\XSdzred{} contra \XSdredtrue), em que os erros dos métodos são da ordem do erro de inversão. A hipótese H5 é sustentada no modelo: a potência informa a velocidade equivalente, mas responde pouco à forma do perfil, e deixa de ser verificação independente quando é usada como entrada.
+
+\subsection{Verificação com medições}\label{sec:verif}
+
+Em Cabauw, foram avaliados \VCn{} registros de 2025. O expoente mediano teve o mesmo padrão do Mato Grande, com cisalhamento diurno maior, e, na SONDA, caiu entre 5 e 6~h, logo após o nascer do sol (Figura~\ref{fig:medido}). O critério de sucesso do protocolo foi atendido nos cenários válidos: a MLP com hora superou significativamente a referência em C3, C4 e N2 (Tabela~\ref{tab:verif}). O cenário C5, também previsto no protocolo, é discutido adiante e não entra nessa avaliação.
+
+
+\input{tab_a4}
+
+Em C4, porém, a referência fixada no protocolo, o expoente dinâmico calibrado por hora, foi frágil: com vento fraco a 40~m, o expoente medido assumiu valores extremos que a calibração extrapolou, e ela ficou pior que o expoente por hora. Com o expoente de teste limitado, o ganho da MLP passou de \VCbRedcalh{} para \VCbRedcalhlim{} (IC 95\% de 5,3\% a 8,9\%) e, contra a linha de base tabular, foi de \VCbRedtab: os \VCbRedcalh{} refletem a fragilidade da referência, e não o ganho da rede. Com um único nível, o ganho contra a linha de base foi pequeno (\VCaRedtab{} em C3 e \VNRedtab{} na SONDA). O padrão do ambiente controlado se repetiu: com um nível, o ganho vem quase todo do condicionamento à velocidade; com dois, a contribuição do aprendizado de máquina se mantém, e o GBM fica próximo da MLP.
+
+\fig{v6_alfa_medido.png}{Expoente de cisalhamento mediano por hora local nas bases medidas: (a) Cabauw, 2025; (b) São João do Cariri, junho de 2007 a maio de 2008. Faixas sombreadas: 18 a 5~h}{fig:medido}{0.66}
+
+Em C3, o nível de 40~m, medido, entrou no cálculo das cargas sem ser entrada do cenário, ao contrário de S3, em que esse nível é estimado. Estimando-o também a partir de 80~m, o RMSE do momento de inclinação da MLP passou de 56,0\% para 59,1\% da média, e o desvio do indicador do mancal, de −14,2\% para −14,8\%, sem mudar a ordem dos métodos; com $\alpha = 1/7$, o desvio passou de −50\% para −58\%.
+
+Três resultados do ambiente controlado não se mantiveram. Os erros absolutos foram de duas a quatro vezes maiores: o RMSE do momento de inclinação ficou entre 50\% e 56\% da média, contra 14\% a 25\% em S3 a S5, o que indica uma referência modelada mais regular que a atmosfera real, embora, em C3 e C4, o nível medido mais alto esteja 30~m abaixo do cubo. O indicador do mancal foi subestimado por todos os métodos com hora, em 10\% a 20\%, e não em poucos por cento; a MLP e a linha de base tabular ficaram entre 10\% e 15\%, com intervalos sobrepostos. Por fim, o expoente medido entre dois níveis mostrou-se frágil com vento fraco. Com $\alpha = 1/7$, o desvio do indicador em C4 foi de \VCbEqfix, próximo ao do Mato Grande, o que sustenta H3 com medições de vento. Em C5, o vento de nacele foi interpolado entre 80 e 140~m, e 140~m é também um nível-alvo; além disso, a potência é sintética. Esse vazamento de informação compromete a validade do cenário: seus erros absolutos (\VCcmlph~m/s com a MLP) são otimistas, ele não é comparável a C4 e, por isso, não consta da Tabela~\ref{tab:verif} nem sustenta conclusões. H4 e H5 não puderam ser verificadas de forma independente com medições.
+
+\subsection{Precisão absoluta e escala de tempo}
+
+Um erro de 50\% da média não indica, por si só, se as estimativas são úteis, pois o uso pretendido define a escala de tempo relevante. Por isso, após a verificação, avaliou-se a precisão em unidades físicas e em médias de 1~h, 1~dia e 7~dias em C4, com as previsões da validação (Tabela~\ref{tab:util}).
+
+\input{tab_a5}
+
+O vento a 200~m é bem estimado ($R^2$ de \UMlpRv{} com a MLP), mas o cisalhamento não: para a diferença entre o vento a 200 e a 80~m, o $R^2$ foi de \UMlpRdv{} com a MLP e praticamente nulo com o expoente constante. No momento de inclinação, o RMSE por registro de 10~minutos da MLP foi de \UMlpTk~kN$\cdot$m, para média de \UtMed~kN$\cdot$m ($R^2$ de \UMlpRt), e $\alpha = 1/7$ teve viés de \UFixTb~kN$\cdot$m. Como os métodos com hora não têm viés apreciável, seus erros se compensam na média temporal: em médias semanais, o $R^2$ da MLP sobe para \UMlpRs, com erro de \UMlpEs{} da média, e o desvio do momento equivalente mensal variou de \UMlpEq. Com $\alpha = 1/7$, o viés domina, e a média temporal não melhora a estimativa; a melhor formulação analítica, o expoente calibrado limitado, ficou entre o expoente por hora e a MLP. Esses erros referem-se ao modelo BEM quase-estacionário, e não às cargas reais da turbina, que não foram medidas. Como o dano cresce com a potência $10/3$ do momento, o desvio anual de \VCbEqmlphv{} da MLP corresponde a cerca de −32\% na soma dos termos de dano, contra cerca de −90\% com $\alpha = 1/7$; a tolerância aceitável para monitoramento não foi definida e exige cargas medidas.
+
+\subsection{Verificações de robustez}\label{sec:rob}
+
+A Tabela~\ref{tab:rob} reúne as verificações acrescentadas após a obtenção dos dados. Nenhuma alterou as conclusões: a vantagem da MLP sobre a linha de base mudou em até cerca de 2 pontos percentuais, todas as reduções continuaram significativas, e os indicadores de carga praticamente não dependem da discretização do modelo BEM. A regressão linear, pior que a linha de base em todos os cenários avaliados, indica que o ganho vem da não linearidade, e não da rede neural em si: o GBM, outro modelo flexível, obteve resultado semelhante.
+
+\input{tab_a6}
+
+\Needspace{4\baselineskip}
+\subsection{Limitações}
+
+A referência principal é dado de modelo, de um único ponto e ano, com os cinco níveis da série usada, e as cargas são aerodinâmicas e quase-estacionárias, sem turbulência, dinâmica estrutural, inclinação do eixo nem sombra da torre. O indicador do mancal usa o expoente da vida de rolamentos aplicado ao momento do rotor, e não à carga no rolamento, que depende do trem de força. Em S5 e C5, a potência é sintética; Cabauw tem um único ano, em clima diferente do Nordeste; e a SONDA não alcança o rotor. O protocolo não teve registro externo, a validação é retrospectiva, os modelos foram treinados dentro de cada base, e a transferência entre anos, turbinas e sítios não foi avaliada \cite{bodini2020}.
+
+\FloatBarrier
+\section{Considerações finais}
+
+O Quadro~\ref{tab:hip} resume a avaliação das hipóteses. Quanto à pergunta de pesquisa, a rede estima o cisalhamento acima do cubo e indicadores das cargas que ele causa melhor que as formulações analíticas com a mesma informação, mas a maior parte da melhora vem da informação de estabilidade e do condicionamento à velocidade medida, que uma linha de base tabular simples já obtém. A contribuição do aprendizado de máquina, MLP ou GBM, aparece quando há dois níveis medidos no rotor: \ZSdTabRed{} no Mato Grande e \VCbRedtab{} em Cabauw no vento a 200~m.
+
+\begin{quadro}[!htb]\centering\caption{Síntese da avaliação das hipóteses}\label{tab:hip}\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.30\textwidth} >{\raggedright\arraybackslash}p{0.16\textwidth} L}\toprule
+Hipótese & Resultado & Evidência principal\\\midrule
+H1: cargas do cisalhamento concentradas nas noites & Sustentada no modelo & \YtiltNoite{} dos termos de dano do indicador do mancal em \YfracNoite{} do tempo (Mato Grande); \VHtilt{} em Cabauw\\
+H2: MLP supera a melhor formulação analítica com indicador indireto de estabilidade & Sustentada, com ressalva & Redução significativa em todos os cenários válidos e bases; com um nível, a linha de base tabular obtém quase todo o ganho; GBM próximo da MLP\\
+H3: erros de perfil se amplificam nas cargas & Sustentada & Erro de 5\% a 160--200~m: 2\% na REWS e 18\% no momento equivalente; $\alpha = 1/7$ subestima o indicador em \YEqFixMinAbs{} a \YEqFixMaxAbs\\
+H4: SCADA equivale a uma torre de dois níveis no momento de inclinação & Não sustentada & S5: \ZSeTiltmlph{} da média, contra \YSdnTiltmlph{} da torre com ruído; não verificável com medições\\
+H5: potência verifica a REWS, mas não a forma do perfil & Sustentada no modelo & Com a REWS fixa, a potência varia cerca de 3\% com $\alpha$ de 0 a 0,4\\\bottomrule
+\end{tabularx}\fonte{Elaborada pelo autor (2026).}\end{quadro}
+
+No modelo, as cargas causadas pelo cisalhamento são predominantemente noturnas, e um expoente constante subestima o indicador de fadiga do mancal em \YEqFixMinAbs{} a \YEqFixMaxAbs{} no Mato Grande e em cerca de 50\% em Cabauw. No ambiente controlado, as grandezas do SCADA (vento no cubo e potência), sem medição de cisalhamento, estimaram o momento de inclinação com erro maior que o de uma torre de dois níveis, e a magnitude dos erros obtida com a referência modelada mostrou-se otimista. Com medições de vento, as estimativas não acompanham a carga calculada para cada registro de 10~minutos e são mais adequadas a indicadores agregados, com erro de \UMlpEs{} em médias semanais e desvio do indicador mensal de \UMlpEq, cuja tolerância para monitoramento ainda precisa ser definida com cargas medidas. O caso de uso potencial é, portanto, o acompanhamento semanal ou mensal do momento de inclinação equivalente associado ao cisalhamento, em locais com medição em dois níveis no rotor, a ser confirmado com cargas medidas, e não a estimativa de cargas instantâneas com apenas o SCADA.
+
+Como trabalhos futuros, indicam-se: combinar o SCADA de cada turbina com o cisalhamento medido na torre do parque; verificar o método com LiDAR e cargas medidas na mesma turbina, com simulação aeroelástica e um modelo do rolamento; avaliar a transferência entre anos, turbinas e sítios; e incluir indicadores diretos de estabilidade, como a diferença de temperatura entre níveis.
+
+\clearpage
+\section{Referências}
+\begin{singlespace}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedright\interlinepenalty=10000
+\input{refs_art}
+\end{singlespace}
+\end{document}

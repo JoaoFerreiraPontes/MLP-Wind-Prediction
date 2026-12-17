@@ -1,0 +1,8 @@
+Artigo (TCC) no leiaute dos TCCs-artigo do curso de Engenharia de Energia do IFRN (Campus Natal-Central), versão final.
+Compilar com XeLaTeX (duas vezes):  xelatex artigo.tex
+Fonte: Carlito (métrica idêntica à Calibri dos modelos em Word). No Overleaf: Menu > Compiler > XeLaTeX.
+Campos a preencher em artigo.tex: matrícula e e-mail (caixa cinza), datas, banca (Examinadores 1 e 2) e o número do TCC (\rodape, "TCC nº XX").
+O logotipo do curso (fig/logo_ee.png) é uma imagem de 1200 dpi recortada do cabeçalho de um TCC do curso; contém só os pixels
+do logotipo, sem texto do documento de origem.
+Figuras em fig/ (todas as usadas pelo artigo). Tabelas em tab_a1.tex a tab_a6.tex; números em num*.tex.
+A origem de cada número está no MANIFESTO.md do pacote de reprodutibilidade.

@@ -1,0 +1,78 @@
+\makeatletter
+\newcommand{\defref}[3]{\expandafter\def\csname cp@#1\endcsname{#2}\expandafter\def\csname ct@#1\endcsname{#3}}
+\renewcommand{\cite}[1]{(\@tempswafalse\@for\@k:=#1\do{\if@tempswa; \fi\@tempswatrue\csname cp@\@k\endcsname})}
+\newcommand{\citet}[1]{\csname ct@#1\endcsname}
+\makeatother
+\defref{arya}{ARYA, 2001}{Arya (2001)}
+\defref{astm}{ASTM, 2017}{ASTM (2017)}
+\defref{bergmeir}{BERGMEIR; BENÍTEZ, 2012}{Bergmeir e Benítez (2012)}
+\defref{bodini2020}{BODINI; OPTIS, 2020}{Bodini e Optis (2020)}
+\defref{breiman}{BREIMAN, 2001}{Breiman (2001)}
+\defref{burton}{BURTON \textit{et al.}, 2011}{Burton \textit{et al.} (2011)}
+\defref{businger}{BUSINGER \textit{et al.}, 1971}{Businger \textit{et al.} (1971)}
+\defref{epe}{EPE, 2024}{EPE (2024)}
+\defref{friedman}{FRIEDMAN, 2001}{Friedman (2001)}
+\defref{gelaro}{GELARO \textit{et al.}, 2017}{Gelaro \textit{et al.} (2017)}
+\defref{gwec}{GWEC, 2023}{GWEC (2023)}
+\defref{haykin}{HAYKIN, 2009}{Haykin (2009)}
+\defref{hersbach}{HERSBACH \textit{et al.}, 2020}{Hersbach \textit{et al.} (2020)}
+\defref{hornik}{HORNIK; STINCHCOMBE; WHITE, 1989}{Hornik, Stinchcombe e White (1989)}
+\defref{iec614001}{IEC, 2019}{IEC (2019)}
+\defref{iec6140012}{IEC, 2017}{IEC (2017)}
+\defref{lightgbm}{KE \textit{et al.}, 2017}{Ke \textit{et al.} (2017)}
+\defref{kingma}{KINGMA; BA, 2015}{Kingma e Ba (2015)}
+\defref{kunsch}{KÜNSCH, 1989}{Künsch (1989)}
+\defref{manwell}{MANWELL; MCGOWAN; ROGERS, 2009}{Manwell, McGowan e Rogers (2009)}
+\defref{melalkia}{MELALKIA; BERREZZEK, 2024}{Melalkia e Berrezzek (2024)}
+\defref{miner}{MINER, 1945}{Miner (1945)}
+\defref{mohandes}{MOHANDES; REHMAN, 2018}{Mohandes e Rehman (2018)}
+\defref{monin}{MONIN; OBUKHOV, 1954}{Monin e Obukhov (1954)}
+\defref{nasapower}{NASA, 2026}{NASA (2026)}
+\defref{optis2021}{OPTIS \textit{et al.}, 2021}{Optis \textit{et al.} (2021)}
+\defref{pedregosa}{PEDREGOSA \textit{et al.}, 2011}{Pedregosa \textit{et al.} (2011)}
+\defref{peterson}{PETERSON; HENNESSEY JR., 1978}{Peterson e Hennessey Jr. (1978)}
+\defref{pontes2026a}{PONTES; PRADO, 2026a}{Pontes e Prado (2026a)}
+\defref{pontes2026b}{PONTES; PRADO, 2026b}{Pontes e Prado (2026b)}
+\defref{rehman2022}{NUHA \textit{et al.}, 2022}{Nuha \textit{et al.} (2022)}
+\defref{roberts}{ROBERTS \textit{et al.}, 2017}{Roberts \textit{et al.} (2017)}
+\defref{stull}{STULL, 1988}{Stull (1988)}
+\defref{sup3rwind}{BENTON \textit{et al.}, 2024}{Benton \textit{et al.} (2024)}
+\defref{vassallo}{VASSALLO; KRISHNAMURTHY; FERNANDO, 2020}{Vassallo, Krishnamurthy e Fernando (2020)}
+\defref{wagner2009}{WAGNER \textit{et al.}, 2009}{Wagner \textit{et al.} (2009)}
+\defref{epeinstr}{EPE, 2017}{EPE (2017)}
+\defref{epent057}{EPE, 2023}{EPE (2023)}
+\defref{mme797}{BRASIL, 2024}{Brasil (2024)}
+\defref{waars2017}{WAARS, 2017}{Waars (2017)}
+\defref{rouholahnejad2025}{ROUHOLAHNEJAD; GOTTSCHALL, 2025}{Rouholahnejad e Gottschall (2025)}
+\defref{infomoney2024}{SPIC..., 2024}{SPIC... (2024)}
+\defref{merra2spec}{BOSILOVICH; LUCCHESI; SUAREZ, 2016}{Bosilovich, Lucchesi e Suarez (2016)}
+\defref{gesdisc2020}{GES DISC, 2020}{GES DISC (2020)}
+\defref{hansen2015}{HANSEN, 2015}{Hansen (2015)}
+\defref{ning2014}{NING, 2014}{Ning (2014)}
+\defref{iea34}{BORTOLOTTI \textit{et al.}, 2019}{Bortolotti \textit{et al.} (2019)}
+\defref{kadlec2009}{KADLEC; GABRYS; STRANDT, 2009}{Kadlec, Gabrys e Strandt (2009)}
+\defref{knmi_cabauw}{KNMI, 2025}{KNMI (2025)}
+\defref{sonda}{INPE, [s.d.]}{INPE ([s.d.])}
+\defref{wagner2010}{WAGNER, 2010}{Wagner (2010)}
+\defref{wharton2012}{WHARTON; LUNDQUIST, 2012}{Wharton e Lundquist (2012)}
+\defref{soltani2013}{SOLTANI \textit{et al.}, 2013}{Soltani \textit{et al.} (2013)}
+\defref{pamososuryo2025}{PAMOSOSURYO; SPAGNOLO; MULDERS, 2025}{Pamososuryo, Spagnolo e Mulders (2025)}
+\defref{stoffelen1998}{STOFFELEN, 1998}{Stoffelen (1998)}
+\defref{movsessian2021}{MOVSESSIAN; SCHEDAT; FABER, 2021}{Movsessian, Schedat e Faber (2021)}
+\defref{kelmarsh}{CUBICO, 2025}{Cubico (2025)}
+\defref{hart2020}{HART \textit{et al.}, 2020}{Hart \textit{et al.} (2020)}
+\defref{stirling2023}{STIRLING, 2023}{Stirling (2023)}
+\defref{frontiers2023}{LETIZIA \textit{et al.}, 2023}{Letizia \textit{et al.} (2023)}
+\defref{patel2026}{PATEL \textit{et al.}, 2026}{Patel \textit{et al.} (2026)}
+\defref{conti2021}{CONTI \textit{et al.}, 2021}{Conti \textit{et al.} (2021)}
+\defref{sathe2013}{SATHE \textit{et al.}, 2013}{Sathe \textit{et al.} (2013)}
+\defref{iso281}{ISO, 2007}{ISO (2007)}
+\defref{kenworthy2024}{KENWORTHY \textit{et al.}, 2024}{Kenworthy \textit{et al.} (2024)}
+\defref{bosveld2020}{BOSVELD, 2020}{Bosveld (2020)}
+\defref{sondascr}{INPE, 2009}{INPE (2009)}
+\defref{harris2020}{HARRIS \textit{et al.}, 2020}{Harris \textit{et al.} (2020)}
+\defref{hoyer2017}{HOYER; HAMMAN, 2017}{Hoyer e Hamman (2017)}
+\defref{hunter2007}{HUNTER, 2007}{Hunter (2007)}
+\defref{mckinney2010}{MCKINNEY, 2010}{McKinney (2010)}
+\defref{virtanen2020}{VIRTANEN \textit{et al.}, 2020}{Virtanen \textit{et al.} (2020)}
+\defref{wisdem}{WISDEM, 2026}{WISDEM (2026)}

@@ -1,0 +1,15 @@
+# Segredos: nunca publicar
+.env
+*.key
+
+# Arquivos gerados
+.preparado
+__pycache__/
+.ipynb_checkpoints/
+
+# Os próprios arquivos .zip (o conteúdo já vai descompactado)
+*.zip
+
+# Sistema
+.DS_Store
+Thumbs.db
